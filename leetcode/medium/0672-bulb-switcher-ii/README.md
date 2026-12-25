@@ -66,13 +66,15 @@ Explanation: Status can be:
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 41 MB  
-**Submitted:** 2026-12-25T14:59:13.727Z  
+**Memory:** 41.4 MB  
+**Submitted:** 2026-12-25T15:00:18.245Z  
 
 ```java
 class Solution {
     public int flipLights(int n, int presses) {
-        if(n == 1)
+        if(n == 1 && presses==0)
+            return 1;
+        else if(n==1 && presses >= 1)
             return 2;
         return (int)Math.pow(2,presses - 1) + n;
     }
